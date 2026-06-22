@@ -45,3 +45,19 @@ jupyter notebook captcha_solver.ipynb
 3. Flatten character patches into feature vectors
 4. Apply K-Means to cluster similar characters together
 5. Map clusters to character labels and evaluate accuracy
+
+## Environment
+
+Developed and tested with:
+
+- Python 3.9+
+- Jupyter Notebook / JupyterLab
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt      # if provided
+# or manually: pip install numpy pandas matplotlib scikit-learn torch torchvision
+```
+
+Open notebooks in order — each notebook builds on outputs from the previous one.
