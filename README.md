@@ -9,8 +9,8 @@ Traditional CAPTCHA solvers rely on supervised learning and large labelled datas
 ## Tech Stack
 
 - **Language:** Python 3
-- **Libraries:** NumPy, scikit-learn, matplotlib, PIL/OpenCV
-- **Algorithm:** K-Means Clustering
+- **Libraries:** NumPy, OpenCV (`cv2`), Matplotlib
+- **Algorithm:** K-Means clustering, implemented from scratch (no `scikit-learn`)
 - **Environment:** Jupyter Notebook
 
 ## Key Concepts
@@ -24,19 +24,27 @@ Traditional CAPTCHA solvers rely on supervised learning and large labelled datas
 
 ```
 ai-captcha-solver-clustering/
-├── captcha_solver.ipynb   # Main notebook
-└── captcha_imgs/                                  # CAPTCHA image dataset
+├── captcha_solver.ipynb       # Main notebook
+├── captcha_solver.ipynb.bak   # Notebook backup
+├── captcha_imgs/              # Sample CAPTCHA images
+│   ├── cap1.png
+│   └── cap2.png
+└── README.md
 ```
 
 ## How to Run
 
+Requires Python 3.9+.
+
 ```bash
 # Install dependencies
-pip install numpy scikit-learn matplotlib pillow jupyter
+pip install numpy opencv-python matplotlib jupyter
 
 # Launch notebook
 jupyter notebook captcha_solver.ipynb
 ```
+
+There is no `requirements.txt` in this repo — install the packages above directly.
 
 ## Approach
 
@@ -45,19 +53,3 @@ jupyter notebook captcha_solver.ipynb
 3. Flatten character patches into feature vectors
 4. Apply K-Means to cluster similar characters together
 5. Map clusters to character labels and evaluate accuracy
-
-## Environment
-
-Developed and tested with:
-
-- Python 3.9+
-- Jupyter Notebook / JupyterLab
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt      # if provided
-# or manually: pip install numpy pandas matplotlib scikit-learn torch torchvision
-```
-
-Open notebooks in order — each notebook builds on outputs from the previous one.
